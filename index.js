@@ -6,7 +6,7 @@ console.log(2027);
 
 
 const prenom ="Lina";
-const age =22;
+let age =22;
 let villeExo2 ="Dakar";
 
 console.log("Je m'appelle "+prenom+" ,j'ai "+age+" ans et j'habite à "+villeExo2+". ");
